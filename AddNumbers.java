@@ -1,6 +1,6 @@
 
 
-import java.util.Scanner; // यही line बहुत जरूरी है!
+import java.util.Scanner; 
 
 class AddNumbers {
     public static void main(String args[]) {
@@ -8,7 +8,7 @@ class AddNumbers {
 
         System.out.println("Enter two numbers");
 
-        Scanner scan = new Scanner(System.in); // अब error नहीं आएगा
+        Scanner scan = new Scanner(System.in);
         a = scan.nextInt();
         b = scan.nextInt();
 
